@@ -1,1 +1,2 @@
+- [実装機能案](https://github.com/katandps/beatoraja_play_recommend/wiki/%E5%AE%9F%E8%A3%85%E6%A9%9F%E8%83%BD%E6%A1%88)
 - [開発用メモ](https://github.com/katandps/beatoraja_play_recommend/wiki/%E9%96%8B%E7%99%BA%E7%94%A8%E3%83%A1%E3%83%A2)
