@@ -1,1 +1,1 @@
-サイドバー
+- [開発用メモ](https://github.com/katandps/beatoraja_play_recommend/wiki/%E9%96%8B%E7%99%BA%E7%94%A8%E3%83%A1%E3%83%A2)
